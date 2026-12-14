@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { recruits, courts, events, users } from "@/lib/data";
+import { recruits, courts, events } from "@/lib/data";
 import { RecruitCard, EventCard } from "@/components/ui";
 
 export default function Home() {
@@ -12,16 +12,16 @@ export default function Home() {
           <h1>仲間が見つかる。<br />場所が見つかる。<br />楽しみが広がる。</h1>
           <p className="hero-sub">名古屋および近郊の人・施設・イベントをつなぎます。</p>
           <div className="row" style={{ marginTop: 10 }}>
-            <Link href="/recruit" className="btn sm w">仲間を探す</Link>
-            <Link href="/courts" className="btn sm w">コートを探す</Link>
+            <Link href="/recruit" className="btn sm">仲間を探す</Link>
+            <Link href="/courts" className="btn sm ghost">コートを探す</Link>
           </div>
         </div>
         <div className="hero-pic" role="img" aria-label="体育館のコートに置かれたピックルボールのパドルと黄緑色のボール" />
       </section>
 
       <section className="grid2" style={{ marginBottom: 24 }}>
-        {[["🤝", "仲間募集", `${open.length}件募集中`, "/recruit"], ["📍", "コート検索", `${courts.length}施設`, "/courts"], ["👤", "プレイヤー", `${users.length}人`, "/players"], ["📅", "大会・イベント", `${events.filter((e) => e.status === "受付中").length}件受付中`, "/events"]].map(([i, t, s, h]) => (
-          <Link key={h} href={h} className="card link"><div className="row"><span style={{ fontSize: 28 }}>{i}</span><div><h3>{t}</h3><span className="sub">{s}</span></div></div></Link>
+        {[["🤝", "仲間募集", `${open.length}件募集中`, "/recruit"], ["📍", "コート検索", `${courts.length}施設`, "/courts"], ["👤", "プレイヤー", "", "/players"], ["📅", "大会・イベント", `${events.filter((e) => e.status === "受付中").length}件受付中`, "/events"]].map(([i, t, s, h]) => (
+          <Link key={h} href={h} className="card link"><div className="row"><span style={{ fontSize: 28 }}>{i}</span><div><h3>{t}</h3>{s && <span className="sub">{s}</span>}</div></div></Link>
         ))}
       </section>
 

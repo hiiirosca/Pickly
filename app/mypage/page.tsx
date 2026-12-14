@@ -27,7 +27,7 @@ export default function Page() {
         {favE.map((e) => <Link key={e.id} href={`/events/${e.id}`} className="card link"><span className="chip">イベント</span><h3 style={{ marginTop: 6 }}>{e.name}</h3><span className="sub">{e.date}</span></Link>)}
       </div>
       <div className="card" style={{ marginBottom: 12 }}><h2>活動履歴</h2><dl><dt>参加履歴</dt><dd>{ME.joined}回</dd><dt>主催履歴</dt><dd>{ME.hosted}回</dd></dl></div>
-      <div className="row"><DemoButton cls="btn ghost" label="ログアウト" /><DemoButton cls="btn ghost" label="退会する" msg="デモ版のため、退会は行われません" /></div>
+      <div className="row"><Link href="/settings" className="btn ghost">⚙️ 設定(表示モード)</Link><DemoButton cls="btn ghost" label="ログアウト" /><DemoButton cls="btn ghost" label="退会する" msg="デモ版のため、退会は行われません" /></div>
     </>
   );
 }

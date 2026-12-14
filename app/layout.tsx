@@ -13,13 +13,17 @@ const bnav = [["/", "🏠", "ホーム"], ["/recruit", "🤝", "募集"], ["/cou
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ja">
+    <html lang="ja" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('pickly-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}" }} />
+      </head>
       <body>
         <div className="demo">デモ版:掲載内容(施設・ユーザー・募集・イベント)はすべて架空です</div>
         <header className="top">
           <div className="top-in">
-            <Link href="/" aria-label="Pickly ホーム"><img src="/logo.svg" alt="Pickly" /></Link>
+            <Link href="/" aria-label="Pickly ホーム"><img className="logo-l" src="/logo.svg" alt="Pickly" /><img className="logo-d" src="/logo-dark.svg" alt="" aria-hidden="true" /></Link>
             <nav className="nav" aria-label="メインメニュー">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}</nav>
+            <Link href="/settings" className="gear" aria-label="設定">⚙️</Link>
           </div>
         </header>
         <main className="wrap">{children}</main>
