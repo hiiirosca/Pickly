@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { recruits, courts, events } from "@/lib/data";
+import { recruits, events } from "@/lib/data";
 import { RecruitCard, EventCard } from "@/components/ui";
 
 export default function Home() {
@@ -20,8 +20,8 @@ export default function Home() {
       </section>
 
       <section className="grid2" style={{ marginBottom: 24 }}>
-        {[["🤝", "仲間募集", `${open.length}件募集中`, "/recruit"], ["📍", "コート検索", `${courts.length}施設`, "/courts"], ["👤", "プレイヤー", "", "/players"], ["📅", "大会・イベント", `${events.filter((e) => e.status === "受付中").length}件受付中`, "/events"]].map(([i, t, s, h]) => (
-          <Link key={h} href={h} className="card link"><div className="row"><span style={{ fontSize: 28 }}>{i}</span><div><h3>{t}</h3>{s && <span className="sub">{s}</span>}</div></div></Link>
+        {[["🤝", "仲間募集", "/recruit"], ["📍", "コート検索", "/courts"], ["👤", "プレイヤー", "/players"], ["📅", "大会・イベント", "/events"]].map(([i, t, h]) => (
+          <Link key={h} href={h} className="card link"><div className="row"><span style={{ fontSize: 28 }}>{i}</span><h3>{t}</h3></div></Link>
         ))}
       </section>
 
