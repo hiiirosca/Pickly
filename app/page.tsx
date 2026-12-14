@@ -7,13 +7,16 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <p style={{ fontWeight: 700 }}>ピックルボールを、もっと身近に。</p>
-        <h1>仲間が見つかる。<br />場所が見つかる。<br />楽しみが広がる。</h1>
-        <p>名古屋および近郊の人・施設・イベントをつなぎます。</p>
-        <div className="row" style={{ marginTop: 12 }}>
-          <Link href="/recruit" className="btn w">仲間を探す</Link>
-          <Link href="/courts" className="btn w">コートを探す</Link>
+        <div className="hero-copy">
+          <p className="hero-lead">ピックルボールを、もっと身近に。</p>
+          <h1>仲間が見つかる。<br />場所が見つかる。<br />楽しみが広がる。</h1>
+          <p className="hero-sub">名古屋および近郊の人・施設・イベントをつなぎます。</p>
+          <div className="row" style={{ marginTop: 10 }}>
+            <Link href="/recruit" className="btn sm w">仲間を探す</Link>
+            <Link href="/courts" className="btn sm w">コートを探す</Link>
+          </div>
         </div>
+        <div className="hero-pic" role="img" aria-label="体育館のコートに置かれたピックルボールのパドルと黄緑色のボール" />
       </section>
 
       <section className="grid2" style={{ marginBottom: 24 }}>

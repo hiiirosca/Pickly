@@ -17,8 +17,21 @@ p{margin:0 0 8px}
 .bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;color:var(--sub);font-size:11px;font-weight:600;min-height:56px}
 .bnav a b{font-size:20px;line-height:1}
 @media(min-width:760px){.nav{display:flex}.bnav{display:none}.wrap{padding-bottom:48px}.grid2{grid-template-columns:1fr 1fr!important}.grid3{grid-template-columns:repeat(3,1fr)!important}}
-.hero{background:linear-gradient(135deg,#0f7a45,#1f9d57);color:#fff;border-radius:20px;padding:28px 20px;margin-bottom:20px}
-.hero .btn.w{color:#0f7a45}.hero h1{font-size:28px}.hero p{opacity:.95}
+.hero{position:relative;overflow:hidden;background:#0d4a2b;color:#fff;border-radius:20px;margin-bottom:20px}
+.hero-copy{position:relative;z-index:1;padding:20px 20px 0}
+.hero-lead{font-weight:700;font-size:13px;margin:0 0 4px;opacity:.95}
+.hero h1{font-size:21px;line-height:1.45;margin:0 0 6px}
+.hero-sub{font-size:13px;margin:0;opacity:.9}
+.hero .btn.w{color:#0d4a2b}
+.hero-pic{position:relative;margin-top:12px;aspect-ratio:16/9;background:url(/hero.jpg) center/cover no-repeat}
+.hero-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d4a2b 0,rgba(13,74,43,0) 38%)}
+@media(min-width:760px){
+.hero{min-height:400px;display:flex;align-items:center}
+.hero-copy{padding:32px 28px;max-width:38%}
+.hero h1{font-size:clamp(20px,2.6vw,26px)}.hero-lead{font-size:14px}.hero-sub{font-size:14px}
+.hero-pic{position:absolute;inset:0;margin:0;aspect-ratio:auto;background-position:center 68%}
+.hero-pic::after{background:linear-gradient(90deg,rgba(13,74,43,.94) 0,rgba(13,74,43,.78) 28%,rgba(13,74,43,0) 40%)}
+}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 20px;border-radius:12px;border:2px solid var(--blue);background:var(--blue);color:#fff;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit}
 .btn.ghost{background:#fff;color:var(--blue)}.btn.sm{min-height:40px;padding:0 14px;font-size:14px}.btn.w{background:#fff;color:var(--blue);border-color:#fff}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
