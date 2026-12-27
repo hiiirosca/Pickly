@@ -16,7 +16,7 @@ export default function Home() {
             <Link href="/courts" className="btn sm ghost">コートを探す</Link>
           </div>
         </div>
-        <div className="hero-pic" role="img" aria-label="体育館のコートに置かれたピックルボールのパドルと黄緑色のボール" />
+        <div className="hero-pic" role="img" aria-label="ピックルボールのパドル" />
       </section>
 
       <section className="grid2" style={{ marginBottom: 24 }}>

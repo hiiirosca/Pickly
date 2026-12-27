@@ -68,6 +68,6 @@ footer{max-width:1040px;margin:0 auto;padding:0 16px 96px;color:var(--sub);font-
 .hero{min-height:400px;display:flex;align-items:center}
 .hero-copy{padding:32px 28px;max-width:38%}
 .hero h1{font-size:clamp(20px,2.6vw,26px)}.hero-lead,.hero-sub{font-size:14px}
-.hero-pic{position:absolute;inset:0;margin:0;aspect-ratio:auto;background-position:center 68%}
+.hero-pic{position:absolute;inset:0;margin:0;aspect-ratio:auto;background-position:center}
 .hero-pic::before{background:linear-gradient(90deg,rgba(11,18,16,.94) 0,rgba(11,18,16,.78) 28%,rgba(11,18,16,0) 40%)}
 }
